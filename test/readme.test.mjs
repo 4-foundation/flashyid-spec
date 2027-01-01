@@ -25,7 +25,7 @@ const KNOWN_ORG = {
 };
 const ALLOW = Object.keys(KNOWN_ORG);
 const LICENCE_LINE =
-  'Licensed under Apache-2.0 (holder Flashy Labs); the estate register in flashyos `tools/estate-licences.mjs` is the authority.';
+  'Licensed under Apache-2.0 (holder Agente Labs); the estate register in flashyos `tools/estate-licences.mjs` is the authority.';
 
 test('the first line is a level-1 heading', () => {
   assert.match(readme, /^# \S.*\n/, 'the README must open with a level-1 heading');
