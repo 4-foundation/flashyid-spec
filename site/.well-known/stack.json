@@ -1,7 +1,7 @@
 {
   "contract": "web4/1",
-  "generated": "2026-10-27",
-  "hub": "https://github.com/AgenteLabs/web4",
+  "generated": "2026-11-19",
+  "hub": "https://github.com/4-foundation/web4",
   "wellKnown": "/.well-known/stack.json",
   "principle": "Own the open protocols through which agents discover, identify, authorize, trust, transact with and audit one another — not the agents.",
   "layers": [
@@ -11,7 +11,7 @@
       "repos": [
         {
           "name": "flashyid-spec",
-          "url": "https://github.com/AgenteLabs/flashyid-spec",
+          "url": "https://github.com/4-foundation/flashyid-spec",
           "kind": "spec",
           "contract": "delegation/1",
           "status": "draft",
@@ -32,7 +32,7 @@
       "repos": [
         {
           "name": "agentgraph",
-          "url": "https://github.com/AgenteLabs/agentgraph",
+          "url": "https://github.com/4-foundation/agentgraph",
           "kind": "spec",
           "contract": "graph/1",
           "status": "draft",
@@ -54,7 +54,7 @@
       "repos": [
         {
           "name": "intent-spec",
-          "url": "https://github.com/AgenteLabs/intent-spec",
+          "url": "https://github.com/Intentmesh-org/intent-spec",
           "kind": "spec",
           "contract": "intent/1",
           "status": "draft",
@@ -63,7 +63,7 @@
         },
         {
           "name": "intentmesh",
-          "url": "https://github.com/AgenteLabs/intentmesh",
+          "url": "https://github.com/Intentmesh-org/intentmesh",
           "kind": "impl",
           "status": "exists",
           "visibility": "private"
@@ -76,7 +76,7 @@
       "repos": [
         {
           "name": "magician",
-          "url": "https://github.com/AgenteLabs/magician",
+          "url": "https://github.com/magician-network/magician",
           "kind": "impl",
           "contract": "trust/1",
           "status": "exists",
@@ -84,7 +84,7 @@
         },
         {
           "name": "Rites-Network",
-          "url": "https://github.com/AgenteLabs/Rites-Network",
+          "url": "https://github.com/Rites-Network/Rites-Network",
           "kind": "impl",
           "contract": "ritual/1",
           "status": "exists",
@@ -106,7 +106,7 @@
       "repos": [
         {
           "name": "agent-wellknown",
-          "url": "https://github.com/AgenteLabs/agent-wellknown",
+          "url": "https://github.com/4-foundation/agent-wellknown",
           "kind": "spec",
           "contract": "agent/1",
           "status": "draft",
@@ -115,7 +115,7 @@
         },
         {
           "name": "agent-dns",
-          "url": "https://github.com/AgenteLabs/agent-dns",
+          "url": "https://github.com/4-foundation/agent-dns",
           "kind": "spec",
           "contract": "agent-dns/1",
           "status": "draft",
@@ -166,7 +166,7 @@
         },
         {
           "name": "flashyos-tools",
-          "url": "https://github.com/AgenteLabs/flashyos-tools",
+          "url": "https://github.com/4-foundation/flashyos-tools",
           "kind": "tooling",
           "status": "exists",
           "visibility": "public"
@@ -186,7 +186,7 @@
       "repos": [
         {
           "name": "agentpay",
-          "url": "https://github.com/AgenteLabs/agentpay",
+          "url": "https://github.com/4-foundation/agentpay",
           "kind": "spec",
           "contract": "pay-policy/1",
           "status": "draft",
@@ -244,7 +244,7 @@
         },
         {
           "name": "flashy-network",
-          "url": "https://github.com/AgenteLabs/flashy-network",
+          "url": "https://github.com/FlashyNetwork/flashy-network",
           "kind": "impl",
           "status": "exists",
           "visibility": "private",
@@ -279,28 +279,28 @@
   "teaching": [
     {
       "name": "flashy-docs",
-      "url": "https://github.com/AgenteLabs/flashy-docs",
+      "url": "https://github.com/4-foundation/flashy-docs",
       "kind": "docs",
       "status": "exists",
       "visibility": "public"
     },
     {
       "name": "flashy-examples",
-      "url": "https://github.com/AgenteLabs/flashy-examples",
+      "url": "https://github.com/4-foundation/flashy-examples",
       "kind": "docs",
       "status": "exists",
       "visibility": "public"
     },
     {
       "name": "web4",
-      "url": "https://github.com/AgenteLabs/web4",
+      "url": "https://github.com/4-foundation/web4",
       "kind": "hub",
       "status": "draft",
       "visibility": "public"
     },
     {
       "name": "stack.json",
-      "url": "https://github.com/AgenteLabs/stack.json",
+      "url": "https://github.com/4-foundation/stack.json",
       "kind": "index",
       "status": "draft",
       "visibility": "public"

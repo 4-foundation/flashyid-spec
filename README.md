@@ -79,15 +79,15 @@ a cryptographic one.
 
 `delegation/1` is the identity layer of Web 4 — the agentic internet as a stack
 of open protocols. The human map of the whole stack is
-[web4](https://github.com/AgenteLabs/web4); its machine twin is
-[stack.json](https://github.com/AgenteLabs/stack.json), served at
+[web4](https://github.com/4-foundation/web4); its machine twin is
+[stack.json](https://github.com/4-foundation/stack.json), served at
 `/.well-known/stack.json`. This repository serves its own institutional front
 door — the same config-driven, dependency-free door every protocol repository in
 the estate serves — generated into `site/` by `node scripts/build-site.mjs` from
 `site.config.json` and its vendored inputs. It is committed here and, once
-deployed, is served at `https://agentelabs.github.io/flashyid-spec/` (committed
+deployed, is served at `https://flashylabs.github.io/flashyid-spec/` (committed
 as of 2026-09-29, not yet fetched).
 
 Status: draft. No independent adopter yet; the first is the gate before this is called a standard.
 
-Licensed under Apache-2.0 (holder Flashy Labs); the estate register in flashyos `tools/estate-licences.mjs` is the authority.
+Licensed under Apache-2.0 (holder Agente Labs); the estate register in flashyos `tools/estate-licences.mjs` is the authority.

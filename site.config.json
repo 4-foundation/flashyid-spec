@@ -55,8 +55,8 @@
     }
   ],
   "links": {
-    "hub": "https://github.com/AgenteLabs/web4",
-    "spec": "https://github.com/AgenteLabs/flashyid-spec",
-    "repo": "https://github.com/AgenteLabs/flashyid-spec"
+    "hub": "https://github.com/4-foundation/web4",
+    "spec": "https://github.com/4-foundation/flashyid-spec",
+    "repo": "https://github.com/4-foundation/flashyid-spec"
   }
 }
